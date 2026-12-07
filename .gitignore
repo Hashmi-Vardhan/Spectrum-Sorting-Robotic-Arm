@@ -1,0 +1,21 @@
+# Arduino generated build output
+build/
+.pio/
+*.elf
+*.hex
+*.bin
+*.o
+*.d
+*.map
+
+# Local settings and logs
+.vscode/
+*.log
+
+# Operating system and editor metadata
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+*.tmp
+*.bak
