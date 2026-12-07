@@ -1,8 +1,5 @@
 #include "meArm.h"
 #include <Servo.h>
-/* Color sorter using MeArm and TSC
- *  mearm library by https://github.com/yorkhackspace/meArm
-*/
 
 //pins for meArm
 int basePin = 11;
@@ -18,7 +15,7 @@ int gripperPin = 6;
 //L           L         = power down no output
 //L           H         = 2%
 //H           L         = 20%
-//H           H         = 100% * (use this setting)
+//H           H         = 100%
 //
 //EO = set to low - low to enable fo setting above
 
@@ -26,7 +23,7 @@ int s2 = 7; //color sensor pin s2 to Arduino pin 7
 int s3 = 8; //color sensor pin s3 to Arduino pin 8
 int outPin = 4; //color sensor pin OUT to Arduino pin 4
 
-//meArm arm: get below parameters from ik_calibration
+
 meArm arm(
       180,0, -pi/2, pi/2,    //Base     (-90 to  90 degrees)
       125,37, pi/4, 3*pi/4,   //Shoulder ( 45 to 135 degrees)
