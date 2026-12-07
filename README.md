@@ -2,7 +2,7 @@
 
 An Arduino-based automated color sorting robotic arm developed as a mini project at NIT Andhra Pradesh in 2023. The system combines color sensing, embedded programming and servo-based motion control to perform automated pick-and-place sorting.
 
-**Project status:** Completed — hardware implemented, tested and demonstrated.
+**Project status:** Completed, hardware implemented, tested and demonstrated.
 
 **Technologies:** `Arduino UNO` `Embedded C++` `TCS3200` `Servo control` `Inverse kinematics`
 
