@@ -1,6 +1,6 @@
 # Spectrum Sorting Robotic Arm
 
-An Arduino-based automated color sorting robotic arm developed as a team mini project at NIT Andhra Pradesh in 2023. The system combines color sensing, embedded programming and servo-based motion control to perform automated pick-and-place sorting.
+An Arduino-based automated color sorting robotic arm developed as a mini project at NIT Andhra Pradesh in 2023. The system combines color sensing, embedded programming and servo-based motion control to perform automated pick-and-place sorting.
 
 **Project status:** Completed — hardware implemented, tested and demonstrated.
 
@@ -16,7 +16,7 @@ An Arduino-based automated color sorting robotic arm developed as a team mini pr
 
 </div>
 
-The animation illustrates the arm motion in a simulation environment. The physical sorting system was also assembled and successfully demonstrated by the project team.
+The animation illustrates the arm motion in a simulation environment. The physical sorting system was also assembled, tested and successfully demonstrated.
 
 ---
 
@@ -85,14 +85,4 @@ The two sketches are separate Arduino programs. The standalone calibration sketc
 
 - Successfully implemented and demonstrated automated color-based pick-and-place sorting on physical hardware.
 - Integrated color sensing with coordinated servo-driven arm movement.
-- Sorting accuracy was observed above 95%.
-
----
-
-## Credits and references
-
-Academic team mini project, Department of Electronics and Communication Engineering, NIT Andhra Pradesh, 2023.
-
-- Arm kinematics and motion library: [meArm / York Hack Space](https://github.com/yorkhackspace/meArm). The library is an external dependency, not original project firmware.
-- [Color Sorting Robotic Arm, ICREST 2019](https://doi.org/10.1109/ICREST.2019.8644167)
-- [Development of Colour Sorting Robotic Arm Using TCS3200 Sensor, ICSPC 2021](https://doi.org/10.1109/ICSPC53359.2021.9689114)
+- Sorting accuracy above 95% was reported in the original project report.
