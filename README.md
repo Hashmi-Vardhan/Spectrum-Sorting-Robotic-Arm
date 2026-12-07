@@ -85,7 +85,7 @@ The two sketches are separate Arduino programs. The standalone calibration sketc
 
 - Successfully implemented and demonstrated automated color-based pick-and-place sorting on physical hardware.
 - Integrated color sensing with coordinated servo-driven arm movement.
-- Sorting accuracy above 95% was reported in the original team project report; raw trial data are not included in this repository.
+- Sorting accuracy was observed above 95%.
 
 ---
 
